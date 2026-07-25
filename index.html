@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,8 +9,15 @@
     <title>Meu Projeto HTML</title>
     <!--CSS interno-->
     <style>
-        body{
-            background-color: rgb(190, 141, 176);
+        body {
+            background-image: url('https://static.vecteezy.com/ti/vetor-gratis/t2/2549469-ondulado-abstrato-lilas-fundo-vetor.jpg');
+            background-attachment: fixed;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
         }
     </style>
 </head>
@@ -18,9 +26,10 @@
     <!--Link interno:rolagem automática-->
     <h1>Exemplo de Link Interno</h1>
     <!--CSS inline-->
-    <p style="background-color: aqua;">Este é um exemplo de link interno em HTML. Clique no link abaixo para rolar até a seção correspondente.</p>
+    <p style="background-color: aqua;">Este é um exemplo de link interno em HTML. Clique no link abaixo para rolar até a
+        seção correspondente.</p>
     <a href="#secao2">Ir para a Seção 2</a>
-    
+
     <!--Destacar (amarelo)-->
     <h1>Título de <mark>nível 1</mark></h1>
     <h2>Título de nível 2</h2>
@@ -28,36 +37,36 @@
     <h4>Título de nível 4</h4>
     <h5>Título de nível 5</h5>
     <h6>Título de nível 6</h6>
-    
+
     <!--Texto em negrito-->
     <p>Primeiro <b>parágrafo do texto.</b></p>
     <p>Segundo <strong>parágrafo do texto.</strong></p>
-    
+
     <!--Texto em itálico-->
     <p>Terceiro <em>págrafo</em> do texto.</p>
     <p>Quarto <i>parágrafo</i> do texto.</p>
-    
+
     <!--Sublinhar texto-->
     <p>Quinto <u>parágrafo</u> do texto.</p>
-    
+
     <!--Texto riscado-->
     <p>Este produto custava R$100, mas agora está em promoção por <s>R$80</s> R$60.</p>
-    
+
     <!--Texto em elevação-->
     <p>2<sup>3</sup> representa dois elevado ao cubo.</p>
     <p>O custo é de R$10<sup>99</sup>.</p>
-    
+
     <!--Texto subscrito-->
     <p>A fórmula da água é H<sub>2</sub>O.</p>
     <p>Este é o texto da nota de rodapé<sub>1</sub>.</p>
-    
+
     <!--Abreviaturas com tradução no mouse-->
     <p>HTML é uma linguagem de marcação usada para criar páginas web. A sigla HTML significa <abbr
             title="Hypertext Markup Language">HTML</abbr>.</p>
-    
-            <!--Quebra de linha-->
+
+    <!--Quebra de linha-->
     <p>Este é o primeiro parágrafo.<br>Este é o segundo parágrafo.</p>
-    
+
     <!--Serra conteúdos (linha)-->
     <p>Este é um parágrafo.</p>
     <hr>
@@ -70,27 +79,27 @@
     <!--Imagem-->
     <img src="https://www.clipartmax.com/png/middle/125-1251212_imagens-png-mais-baixar-imagens-de-desenhos-em-png.png"
         alt="Desenho do personagem Chaves" title="Personagem Chaves" width="200" style="border: solid rgb(255, 0, 98);">
-    
+
     <!--Link externo-->
     <a href="https://fluxo-sbwz.vercel.app/" target="_blank">Abrir em nova janela/aba</a>
-   
+
     <!--Email-->
     <a href="mailto:miranda.santos.aline@escola.pr.gov.br">Enviar e-mail</a>
-   
+
     <!--Lista ordenada-->
     <ol>
         <li>300 ml de leite</li>
         <li>3 ovos</li>
         <li>meia xícara de açucar</li>
     </ol>
-   
+
     <!--Lista não ordenada-->
     <ul type="circle">
         <li>Item 1</li>
         <li>Item 2</li>
         <li>Item 3</li>
     </ul>
-   
+
     <!--Lista com descrição-->
     <dl>
         <dt>Título 1</dt>
@@ -102,7 +111,7 @@
         <dt>Título 3</dt>
         <dd>Descrição detalhada do título 3.</dd>
     </dl>
-   
+
     <!--Lista aninhada(uma lista dentro da outra)-->
     <ul>
         <li>Item 1</li>
@@ -115,7 +124,7 @@
         </li>
         <li>Item 3</li>
     </ul>
-   
+
     <!--Tabela simples-->
     <table border="1" style="border: rgb(211, 99, 105);">
         <tr>
@@ -134,7 +143,7 @@
             <td>Desenvolvedor</td>
         </tr>
     </table>
-   
+
     <!--Atributo cellpadding-->
     <table border="1" cellpadding="10">
         <tr>
@@ -146,7 +155,7 @@
             <td>Célula 2</td>
         </tr>
     </table>
-   
+
     <!--Atributo cellspacing-->
     <table border="1" cellspacing="20">
         <tr>
@@ -158,7 +167,7 @@
             <td>Célula 2</td>
         </tr>
     </table>
-    
+
     <!--Atributo width (largura da tabela)-->
     <table border="1" width="50%">
         <tr>
@@ -170,7 +179,7 @@
             <td>Dado 2</td>
         </tr>
     </table>
-   
+
     <!--Atributo height (altura da tabela)-->
     <table border="1" height="150">
         <tr>
@@ -178,7 +187,7 @@
             <td>Célula 2</td>
         </tr>
     </table>
-   
+
     <!--Atributo align (alinhamento da tabela)-->
     <table border="1" align="center">
         <tr>
@@ -190,7 +199,7 @@
             <td>Dado 2</td>
         </tr>
     </table>
-   
+
     <!--Cor de fundo (linha da tabela)-->
     <table>
         <tr bgcolor="#FF0000">
@@ -202,7 +211,7 @@
             <td>Coluna 4</td>
         </tr>
     </table>
-   
+
     <!--Atributo colspan (nº colunas horizontal)-->
     <table border="1">
         <tr>
@@ -217,7 +226,7 @@
             <td>Telefone: 1234-5678</td>
         </tr>
     </table>
-   
+
     <!--Atributo rowspan (nº linhas)-->
     <table border="1">
         <tr>
@@ -295,16 +304,16 @@
             </tr>
         </tbody>
     </table>
-   
+
     <!--Formulário-->
-   
+
     <!--Atributo action (URL para enviar os dados)-->
     <form action="submit.php" method="get">
         <label for="query">Pesquisar:</label>
         <input type="text" id="query" name="query">
         <input type="submit" value="Enviar">
     </form>
-  
+
     <!--Atributo method(como os dados devem ser enviados ao servidor)-->
     <form action="submit.php" method="post">
         <label for="name">Nome:</label>
@@ -318,7 +327,7 @@
 
         <input type="submit" value="Enviar">
     </form>
-   
+
     <!--Atributo enctype (como os dados devem ser organizados)-->
     <form action="submit.php" method="post" enctype="multipart/form-data">
         <!-- Campos do formulário -->
@@ -428,16 +437,16 @@
     <form action="submit.php" method="post">
         <label for="meeting-date">Data da Reunião:</label>
         <input type="date" id="meeting-date" name="meeting-date"><br>
-    <!--(horas e minutos)-->
+        <!--(horas e minutos)-->
         <label for="meeting-time">Horário da Reunião:</label>
         <input type="time" id="meeting-time" name="meeting-time"><br>
-    <!--(data e horário)-->
+        <!--(data e horário)-->
         <label for="event-datetime">Data e Horário do Evento:</label>
         <input type="datetime-local" id="event-datetime" name="event-datetime"><br>
 
         <input type="submit" value="Enviar">
     </form>
-   
+
     <!--Lista suspensa de opções-->
     <form action="submit.php" method="post">
         <label for="fruta">Escolha sua fruta favorita:</label>
@@ -500,4 +509,5 @@
         <input type="submit" value="Enviar">
     </form>
 </body>
+
 </html>
